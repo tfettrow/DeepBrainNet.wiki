@@ -1,4 +1,4 @@
-blah blah explain generally what we are doing XX 
+Steps for running DBN brain age prediction tool on MiM data
 
 ~ need to make sure Skull_Stripped T1 (this is done via preprocess_fmri.sh (MiM_Shell repo)
 
